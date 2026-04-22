@@ -1,0 +1,22 @@
+# Python
+venv/
+__pycache__/
+*.pyc 
+*.pyo 
+.pytest_cache/
+
+# Secrets (Never commit .env)
+.env
+
+# OS
+.DS_Store
+Thumb.db
+
+#IDE
+.vscode/
+.idea/
+*.subline-project
+*.sublime-workspace
+
+#Docker
+*.tar
